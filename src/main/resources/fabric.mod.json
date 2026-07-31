@@ -20,6 +20,9 @@
 		],
 		"fabric-datagen": [
 			"com.xingci.rawiceether.RawIceEtherModDataGenerator"
+		],
+		"client": [
+			"com.xingci.rawiceether.client.RawIceEtherModClient"
 		]
 	},
 	"mixins": [

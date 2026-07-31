@@ -1,5 +1,7 @@
 package com.xingci.rawiceether;
 
+import com.xingci.rawiceether.item.ModCreativeModeTabs;
+import com.xingci.rawiceether.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -22,6 +24,9 @@ public class RawIceEtherMod implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+
+		ModItems.register();
+		ModCreativeModeTabs.register();
 	}
 
 	public static Identifier id(String path) {
