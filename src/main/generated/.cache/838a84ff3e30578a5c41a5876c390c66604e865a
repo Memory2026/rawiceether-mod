@@ -1,7 +1,16 @@
 // 26.2	-999999999-01-01T00:00:00	RawIceEther Mod/Model Definitions
+f338a17c5cc93e2e59c1f681cc1f2dc68d1b051e assets/rawiceether-mod/blockstates/ice_ether_block.json
+22fe5c5b29b19c4c2406816f66f2a68c73e8bdbe assets/rawiceether-mod/blockstates/ice_ether_ore.json
+02dff1c835a3f848d6cca665317800bb88f45ada assets/rawiceether-mod/blockstates/raw_ice_ether_block.json
 139004349e27185e26d2d2305a0b8473428bc1e7 assets/rawiceether-mod/items/ice_ether.json
+8e5817cacd9afccbe22b442cb469f6b8c244412a assets/rawiceether-mod/items/ice_ether_block.json
+64b185a08d15f8f263837c860de48af7777cdd7e assets/rawiceether-mod/items/ice_ether_ore.json
 24af195f36d341771281e69b5fc896936e3ab96d assets/rawiceether-mod/items/material/cardboard.json
 97aaa1ba919100457adeb7517c7b8e1cbb23ae8d assets/rawiceether-mod/items/raw_ice_ether.json
+0a27a2d015ace624d43bf6b21a1171d813f4e486 assets/rawiceether-mod/items/raw_ice_ether_block.json
+027d7680e6360bc18808206558b20a48531e9d8a assets/rawiceether-mod/models/block/ice_ether_block.json
+0927e3cf8fa161ad5034e68ad1858fe9890953d6 assets/rawiceether-mod/models/block/ice_ether_ore.json
+e4d770fef3d12942f96846b7c408920d435099ae assets/rawiceether-mod/models/block/raw_ice_ether_block.json
 e484ac2f7df909094772bbfc98ba4b14ae1c8ba5 assets/rawiceether-mod/models/item/ice_ether.json
 f40647dd0b4d9ef8d3fcc910ef35cd06988eb6b0 assets/rawiceether-mod/models/item/material/cardboard.json
 2ccc78fc1349f29c2968b0e98193027bf507e6b8 assets/rawiceether-mod/models/item/raw_ice_ether.json

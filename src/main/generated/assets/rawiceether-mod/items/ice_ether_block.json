@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "rawiceether-mod:block/ice_ether_block"
+  }
+}

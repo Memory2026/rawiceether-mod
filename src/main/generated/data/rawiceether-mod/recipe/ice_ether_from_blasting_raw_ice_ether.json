@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "experience": 0.7,
+  "group": "ice_ether",
+  "ingredient": "rawiceether-mod:raw_ice_ether",
+  "result": {
+    "id": "rawiceether-mod:ice_ether"
+  }
+}

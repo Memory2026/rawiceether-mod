@@ -1,4 +1,7 @@
 {
+  "block.rawiceether-mod.ice_ether_block": "Ice Ether Block",
+  "block.rawiceether-mod.ice_ether_ore": "Ice Ether Ore",
+  "block.rawiceether-mod.raw_ice_ether_block": "Raw Ice Ether Block",
   "item.rawiceether-mod.ice_ether": "Ice Ether",
   "item.rawiceether-mod.material.cardboard": "Cardboard",
   "item.rawiceether-mod.raw_ice_ether": "Raw Ice Ether",

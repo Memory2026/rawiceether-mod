@@ -1,0 +1,3 @@
+// 26.2	-999999999-01-01T00:00:00	RawIceEther Mod/Tags for minecraft:block
+3b04ffc4b5efa083ef38a962382ce9bd87299f4a data/minecraft/tags/block/mineable/pickaxe.json
+20aa71f7813af2d9b0bc0c0438d25a845b88ff2f data/minecraft/tags/block/needs_iron_tool.json

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": "rawiceether-mod:raw_ice_ether",
+  "result": {
+    "id": "rawiceether-mod:ice_ether"
+  }
+}

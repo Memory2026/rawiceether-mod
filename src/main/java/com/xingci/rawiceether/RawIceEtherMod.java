@@ -1,5 +1,6 @@
 package com.xingci.rawiceether;
 
+import com.xingci.rawiceether.block.ModBlocks;
 import com.xingci.rawiceether.item.ModCreativeModeTabs;
 import com.xingci.rawiceether.item.ModItems;
 import net.fabricmc.api.ModInitializer;
@@ -25,7 +26,9 @@ public class RawIceEtherMod implements ModInitializer {
 
 		LOGGER.info("Hello Fabric world!");
 
+		// ========================= 类结尾主类调用方法调用 =========================
 		ModItems.register();
+		ModBlocks.register();
 		ModCreativeModeTabs.register();
 	}
 

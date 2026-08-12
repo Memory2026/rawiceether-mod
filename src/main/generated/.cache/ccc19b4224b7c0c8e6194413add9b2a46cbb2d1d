@@ -1,0 +1,4 @@
+// 26.2	-999999999-01-01T00:00:00	RawIceEther Mod/Block Loot Tables
+7c7fbefe8cb37656a2f64a8e81d837e837c5a95f data/rawiceether-mod/loot_table/blocks/ice_ether_block.json
+12f2ae819fd68d42f8ca2e6b3704e24cc5e83a65 data/rawiceether-mod/loot_table/blocks/ice_ether_ore.json
+917108f0879f24813ee7345c18b90af43d86ae33 data/rawiceether-mod/loot_table/blocks/raw_ice_ether_block.json
